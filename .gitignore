@@ -1,0 +1,13 @@
+# Generated reports
+reports/
+
+# Runtime logs
+logs2/
+
+# Backup files
+*.bak
+*.old
+*~
+
+# Temporary ownership test
+projects2/ownership-test.txt
