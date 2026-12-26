@@ -1,2 +1,16 @@
-Linux is essential for DevOps Engineering
-linux is a lifeline for DevOps Engineers
+LINUX HEALTH MONITORING TOOLKIT
+
+Project Purpose:
+Automate basic Linux system health checks using Bash scripting.
+
+Key Features:
+1. System information collection.
+2. Memory and disk monitoring.
+3. Background service monitoring.
+4. File permission inspection.
+5. Automated health checks.
+
+Technology:
+- Ubuntu Linux
+- Bash scripting
+- Linux command-line utilities
