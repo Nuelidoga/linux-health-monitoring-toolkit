@@ -27,6 +27,7 @@ run_check() {
 
 run_check "System information" "system-info.sh"
 run_check "Resource monitoring" "monitor.sh"
+run_check "CPU monitoring" "cpu-check.sh"
 run_check "Service monitoring" "service-check.sh"
 run_check "Permission monitoring" "permission-check.sh"
 
@@ -38,3 +39,4 @@ echo "All monitoring tasks have been executed." >> "$REPORT"
 echo "========================================"
 echo "Linux health check completed."
 echo "Report: $REPORT"
+
