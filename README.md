@@ -1,6 +1,6 @@
 # Linux Server Health Monitoring and Administration Toolkit
 
-A Bash-based Linux administration and monitoring toolkit developed in an Ubuntu environment running on WSL2.
+A Linux system administration toolkit designed to simplify resource monitoring and routine server health checks using bash. 
 
 This project demonstrates practical Linux system administration, resource monitoring, service checks, file permissions, Bash scripting, and Git version control.
 
